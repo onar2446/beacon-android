@@ -2,19 +2,14 @@ package eg.beacon.app.data
 
 import eg.beacon.app.model.FloodInputs
 import eg.beacon.app.model.HeatInputs
-import eg.beacon.app.model.Region
 import eg.beacon.app.model.Role
 
 object DemoData {
-    val roles = Role.entries.toList()
-    val regions = Region.entries.toList()
     val defaultFloodInputs = FloodInputs()
     val defaultHeatInputs = HeatInputs()
 
     const val floodShelter = "Qift Primary School"
     const val floodResourceLabel = "Sample route and shelter · simulated"
-    const val coolingPoint = "Qift Youth Center"
-    const val heatWindowLabel = "11:00–17:00 · scenario window"
 
     fun actionFor(role: Role): String = when (role) {
         Role.RESIDENT -> "Review the sample evacuation route and move toward higher ground if instructed by local authorities."

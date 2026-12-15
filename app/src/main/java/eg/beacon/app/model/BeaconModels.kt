@@ -42,7 +42,6 @@ data class FloodSnapshot(
     val currentRisk: Int,
     val peakRisk: Int,
     val depthMeters: Double = 0.75,
-    val arrivalMin: Int = 50,
     val arrivalRangeMin: IntRange = 40..60,
     val routeKm: Double = 1.2,
     val walkMin: Int = 16

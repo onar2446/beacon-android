@@ -6,7 +6,7 @@ Native Android competition demo combining Beacon Flood and Beacon Heat.
 
 - JDK 17
 - Android SDK Platform 35 and Build Tools 35
-- `./gradlew :app:assembleDebug`
+- `gradle :app:assembleDebug` (Gradle 8.13)
 
 The project requests no runtime permissions and has no account, backend, internet access, GPS, or map requirement. Building requires the Android toolchain and dependency resolution.
 
@@ -21,4 +21,4 @@ The project requests no runtime permissions and has no account, backend, interne
 
 - Japan Ministry of the Environment, WBGT estimation method: https://www.wbgt.env.go.jp/wbgt_detail.php
 - Ono et al. (2014), DOI: https://doi.org/10.11227/seikisho.50.147
-- Original app concept: `SAYLGUARD-HEATPULSE.md`
+- Design and simulation limits: `PRODUCT.md`

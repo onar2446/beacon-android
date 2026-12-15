@@ -32,12 +32,12 @@ The demo starts with the documented sequence: a resident viewing a flood scenari
 - English-only UI. System light/dark theme.
 - Offline operation; no account, server, API, internet permission, or GPS requirement.
 - User-selected minimum Android API 35.
-- Flood outputs and scenario assets are demo data and must remain explicitly labeled as simulated. No trained network weights or training/validation datasets are present, so the app must not claim to run SAYL-NET or show its demo output as a calibrated forecast.
+- Flood outputs and scenario assets are demo data and must remain explicitly labeled as simulated.
 - Heat inputs are editable demo values. WBGT uses the published Ono et al. (2014) estimate documented by Japan's Ministry of the Environment: air temperature, relative humidity, global solar radiation, and wind speed. Label it as an estimate/simulation, never as a station measurement; it is not locally validated for Qena.
-- No trained flood/heat model weights or training/validation datasets are present. Do not claim the demo runs SAYL-NET or HEAT-NET; simulated flood outputs must be explicitly labeled and must not be described as a forecast.
+- No trained SAYL-NET/HEAT-NET weights or training/validation datasets are present. Do not claim the demo runs those models or show synthetic outputs as calibrated forecasts.
 - No maps in the first version.
 - The dashboard prioritizes the hazard with the nearest onset. At equal onset, show both as simultaneous priorities without comparing unlike index scales.
-- The Android source project does not yet exist; Gradle and Android platform/build-tools are not installed. `/opt/android-sdk` contains platform-tools only.
+- The Android source now exists. This host lacks Gradle and Android platform/build-tools; `/opt/android-sdk` contains platform-tools only. GitHub Actions is the available build environment.
 
 ## Brand Commitments
 
