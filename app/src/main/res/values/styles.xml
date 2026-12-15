@@ -1,0 +1,12 @@
+<resources>
+    <style name="Theme.Beacon" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowActionModeOverlay">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:colorAccent">#2F6B5A</item>
+        <item name="android:windowBackground">#F7F3EA</item>
+    </style>
+</resources>
